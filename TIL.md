@@ -24,3 +24,6 @@ anytime, not just during formal lessons.
 # October 25 2026
 - Finished API folder and familiarized myself a little bit towards request.get and Dictionary
 - Added template for lesson 4
+
+# December 10 2026
+- Finished lesson 4 and relearned about functions.
